@@ -234,6 +234,7 @@ MonoBehaviour:
   _rigidbody: {fileID: 0}
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
+  _forceKinematicDisabled: 0
 --- !u!114 &-2272584059713095761
 MonoBehaviour:
   m_ObjectHideFlags: 0

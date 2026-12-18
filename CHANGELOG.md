@@ -1,6 +1,16 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 06/11/2026
+### Update
+* Update to Unity 6000.0.66f2
+* Update to SDK v203
+  * Fix obsolete message type from Platform SDK
+* Update app version to 2.0.5
+
+## 06/10/2026
+* Update to SDK v201
+
 ## 01/23/2025
 * Update to SDK v81
 * Update to Unity 6000.0.59f2

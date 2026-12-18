@@ -10,12 +10,12 @@ This codebase serves as a reference and template for MR projects. You can test t
 
 This project showcases Scene API, Passthrough, Shared Spatial Anchors, Colocation, Interaction SDK, and Passthrough Styling in a multiplayer escape room experience.
 
-Built using the [Unity engine](https://unity.com/) with Unity 6000.0.59f2 and [Photon Fusion](https://doc.photonengine.com/fusion/current/fusion-intro) for networking, it demonstrates how the app adapts to the physical environment through capabilities like Scene understanding, real-time multiplayer collaboration, and dynamic content placement.
+Built using the [Unity engine](https://unity.com/) with Unity 6000.0.66f2 and [Photon Fusion](https://doc.photonengine.com/fusion/current/fusion-intro) for networking, it demonstrates how the app adapts to the physical environment through capabilities like Scene understanding, real-time multiplayer collaboration, and dynamic content placement.
 
 ## How to Run the Project in Unity
 
 1. [Configure the project](./Documentation/ProjectConfiguration.md) with Meta Quest and Photon.
-2. Use *Unity 6000.0.59f2* or newer.
+2. Use *Unity 6000.0.66f2* or newer.
 3. Load the [Assets/CrypticCabinet/Scenes/MainScene.unity](./Assets/CrypticCabinet/Scenes/MainScene.unity) scene.
 4. To test in the Editor, use Quest Link:
     <details>
@@ -45,11 +45,10 @@ Built using the [Unity engine](https://unity.com/) with Unity 6000.0.59f2 and [P
 
 This project uses the following plugins and software:
 
-- [Unity](https://unity.com/download) 6000.0.59f2 or newer
+- [Unity](https://unity.com/download) 6000.0.66f2 or newer
 - [Meta XR Core SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-core-sdk-269169)
 - [Meta XR Platform SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-platform-sdk-262366)
 - [Meta XR Interaction SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-interaction-sdk-265014)
-- [Meta XR Simulator](https://assetstore.unity.com/packages/tools/integration/meta-xr-simulator-266732)
 - [Mixed Reality Utility Kit](https://assetstore.unity.com/packages/tools/integration/meta-mr-utility-kit-272450)
 - [Photon Fusion](https://www.photonengine.com/fusion)
 - [UniTask](https://github.com/Cysharp/UniTask)
@@ -81,7 +80,6 @@ Familiarize yourself with the packages and tools that enable Cryptic Cabinet to 
 - [Meta XR Core SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-core-sdk-269169): This package includes core features for mixed reality development, such as Passthrough, Anchors, and Scene, to help you create engaging and immersive experiences.
 - [Meta XR Platform SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-platform-sdk-262366): This package enables you to create social immersive experiences that support matchmaking, in-app purchases, downloadable content (DLC), cloud storage, and more.
 - [Meta XR Interaction SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-interaction-sdk-265014): This package contains components unique to Interaction SDK that are used for controller and hand interactions and body pose detection.
-- [Meta XR Simulator](https://assetstore.unity.com/packages/tools/integration/meta-xr-simulator-266732): This lightweight XR runtime enables you to simulate Meta Quest headsets and features on the API level so you can iterate and test your experiences without a physical device.
 - [Photon Fusion](https://www.photonengine.com/fusion#): Seamlessly support multiplayer modes by implementing this networking solution to handle and route networking traffic in shared user experiences.
 - [UniTask](https://github.com/Cysharp/UniTask?tab=readme-ov-file): This package provides efficient allocation-free async/await integration for Unity.
 

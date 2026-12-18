@@ -44,7 +44,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: bc7518be97c0a89419b07d3a7213054c, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: bc7518be97c0a89419b07d3a7213054c, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.501
@@ -2242,7 +2242,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: f9df5c2f6bb1f1f48b000b511297b8c2, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: f9df5c2f6bb1f1f48b000b511297b8c2, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -2831,7 +2831,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 955a65af27376e84d8605d551bda33a5, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 955a65af27376e84d8605d551bda33a5, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -4489,7 +4489,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 1fc38a9a277b8dc488a20f02c6f3f173, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1fc38a9a277b8dc488a20f02c6f3f173, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -4618,7 +4618,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 2d1c1d0db2bfa9f4c99a68f3794a61c0, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 2d1c1d0db2bfa9f4c99a68f3794a61c0, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -6323,7 +6323,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 659c72790f2875e4a8955d139f0cc37b, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 659c72790f2875e4a8955d139f0cc37b, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -8142,7 +8142,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: ee1b500d2f6f4ee49affcd1f375c1355, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: ee1b500d2f6f4ee49affcd1f375c1355, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1

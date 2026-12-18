@@ -134,7 +134,7 @@ namespace CrypticCabinet.Utils
             return true;
 #else
             var loggedInUserResult = await Users.GetLoggedInUser().Gen();
-            if (!loggedInUserResult.IsError && loggedInUserResult.Type == Message.MessageType.User_GetLoggedInUser)
+            if (!loggedInUserResult.IsError && loggedInUserResult.DataType == typeof(User))
             {
                 s_loggedInUser = loggedInUserResult.GetUser();
                 Debug.Log(

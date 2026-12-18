@@ -580,6 +580,7 @@ MonoBehaviour:
   _rigidbody: {fileID: 0}
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
+  _forceKinematicDisabled: 0
 --- !u!1 &5577552077442205335
 GameObject:
   m_ObjectHideFlags: 0

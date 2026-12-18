@@ -1268,7 +1268,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 97743f758f4b56d4280235ae197b2403, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 97743f758f4b56d4280235ae197b2403, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -2482,6 +2482,7 @@ MonoBehaviour:
   _rigidbody: {fileID: 0}
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
+  _forceKinematicDisabled: 0
 --- !u!54 &6977353928280193673
 Rigidbody:
   m_ObjectHideFlags: 0

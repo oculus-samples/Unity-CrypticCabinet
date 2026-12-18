@@ -79,3 +79,6 @@ crashlytics-build.properties
 
 keystore-passwords.txt
 /.utmp
+
+# Local Unity Pipeline editor/session settings
+/ProjectSettings/Packages/com.unity.pipeline/

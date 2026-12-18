@@ -826,6 +826,7 @@ MonoBehaviour:
   _rigidbody: {fileID: 0}
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
+  _forceKinematicDisabled: 0
 --- !u!114 &3867578258880085738
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1761,7 +1762,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: b1df8645b2811d940b59dd3682307bc8, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b1df8645b2811d940b59dd3682307bc8, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -1858,7 +1859,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: b1294528fcb4c244ba87264cce6f75de, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b1294528fcb4c244ba87264cce6f75de, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.2
@@ -2069,6 +2070,7 @@ MonoBehaviour:
   _rigidbody: {fileID: 0}
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
+  _forceKinematicDisabled: 0
 --- !u!114 &3587262299792037001
 MonoBehaviour:
   m_ObjectHideFlags: 0

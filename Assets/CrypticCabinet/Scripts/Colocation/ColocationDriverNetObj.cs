@@ -96,10 +96,17 @@ namespace CrypticCabinet.Colocation
             }
 
             var roomGuids = MRUK.Instance.Rooms.Select(room => room.Anchor.Uuid.ToString()).ToArray();
-            var floorAnchor = MRUK.Instance.GetCurrentRoom().FloorAnchor;
+            var floorAnchors = MRUK.Instance.GetCurrentRoom().FloorAnchors;
+            var floorAnchorTransform = floorAnchors.Count > 0 ? floorAnchors[0].transform : null;
+            if (floorAnchorTransform == null)
+            {
+                Debug.LogError("Floor not found, resorting to Position (0,0,0)", this);
+            }
 
+            var floorPos = floorAnchorTransform ? floorAnchorTransform.position : Vector3.zero;
+            var floorRotation = floorAnchorTransform ? floorAnchorTransform.rotation : Quaternion.identity;
             Debug.Log($"Sending shared scene guids = {roomGuids.ListToString()}", this);
-            ReceiveSharedSceneClientRpc(info.Source, roomGuids, m_groupUuid.ToString(), floorAnchor.transform.position.ToString(), floorAnchor.transform.rotation.ToString());
+            ReceiveSharedSceneClientRpc(info.Source, roomGuids, m_groupUuid.ToString(), floorPos.ToString(), floorRotation.ToString());
         }
 
         [Rpc(sources: RpcSources.StateAuthority, targets: RpcTargets.All)]

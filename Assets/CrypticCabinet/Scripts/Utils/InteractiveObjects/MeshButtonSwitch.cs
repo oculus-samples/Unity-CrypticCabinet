@@ -21,7 +21,7 @@ namespace CrypticCabinet.Utils.InteractiveObjects
 
         [SerializeField] private float m_switchSpeed = 5f;
 
-        [Networked(OnChanged = nameof(OnSwitchChanged)), SerializeField]
+        [Networked(OnChanged = nameof(OnSwitchChanged)), UnitySerializeField]
         private bool IsSwitchedOn { get; set; }
 
         [SerializeField] private Quaternion m_targetLocalRotationOn;
