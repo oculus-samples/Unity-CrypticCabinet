@@ -499,6 +499,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &808592786304071893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -772,6 +773,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!1 &2042487916847245005
 GameObject:
   m_ObjectHideFlags: 0
@@ -1992,6 +1994,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &5604203566217035045
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3056,6 +3059,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &731645636436101302
 MonoBehaviour:
   m_ObjectHideFlags: 0

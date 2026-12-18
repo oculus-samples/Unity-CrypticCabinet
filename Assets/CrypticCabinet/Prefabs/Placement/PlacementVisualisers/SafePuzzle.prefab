@@ -53,7 +53,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 4500215561370625944}
   _rigidbody: {fileID: 920387732881189448}
-  _physicsGrabbable: {fileID: 0}
   _resetGrabOnGrabsUpdated: 1
   _slippiness: 0
   _supportedGrabTypes: 1
@@ -177,7 +176,6 @@ MonoBehaviour:
   _rigidbody: {fileID: 920387732881189448}
   _grabSource: {fileID: 7654880740722827325}
   _resetGrabOnGrabsUpdated: 1
-  _physicsGrabbable: {fileID: 0}
   _movementProvider: {fileID: 3081313114794777615}
 --- !u!114 &8669772658012772417
 MonoBehaviour:
@@ -315,10 +313,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6454878182293104115}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -423,7 +421,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 4500215561370625944}
   _rigidbody: {fileID: 920387732881189448}
-  _physicsGrabbable: {fileID: 0}
   _resetGrabOnGrabsUpdated: 1
   _slippiness: 0
   _supportedGrabTypes: 1

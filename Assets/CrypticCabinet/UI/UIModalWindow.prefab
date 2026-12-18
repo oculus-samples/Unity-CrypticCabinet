@@ -2568,6 +2568,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2589,9 +2591,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &8531643935194863353
 MeshCollider:
@@ -4601,6 +4605,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &6658370475755102685
 GameObject:
   m_ObjectHideFlags: 0
@@ -4763,6 +4768,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4784,9 +4791,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1504136334126815111
 MonoBehaviour:
@@ -5507,6 +5516,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5528,9 +5539,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &4931420702849092755
 MeshCollider:
@@ -6613,6 +6626,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &8258149973311482156
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6929,6 +6943,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &5934676212936935838
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7229,6 +7244,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &8707240971626433576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7567,6 +7583,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &1127067253156394592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8035,6 +8052,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &8996298022677357625
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8329,6 +8347,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &3053175243205799597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8653,6 +8672,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &3175537771654966206
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8988,6 +9008,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &972174761624331727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9283,6 +9304,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!82 &5947862176174176292 stripped
 AudioSource:
   m_CorrespondingSourceObject: {fileID: 2967659922656751992, guid: baff620bf65ee7c4d98dd5d7ac173542, type: 3}
@@ -9578,6 +9600,7 @@ SortingGroup:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_SortAtRoot: 1
+  m_Sort3DAs2D: 0
 --- !u!114 &8763514339958895546
 MonoBehaviour:
   m_ObjectHideFlags: 0
