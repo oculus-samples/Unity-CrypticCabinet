@@ -82,3 +82,7 @@ keystore-passwords.txt
 
 # Local Unity Pipeline editor/session settings
 /ProjectSettings/Packages/com.unity.pipeline/
+
+# Created by Meta XR Core SDK 2xx with the build PC's LAN IP and an access token
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta

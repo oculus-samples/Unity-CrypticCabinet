@@ -150,8 +150,6 @@ PlayerSettings:
   tvOSBundleVersion: 1.0
   bundleVersion: 2.0.5
   preloadedAssets:
-  - {fileID: 0}
-  - {fileID: 0}
   - {fileID: 11400000, guid: b9fd417b58a9be746a5f39f66a703832, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
@@ -532,7 +530,10 @@ PlayerSettings:
       m_Height: 720
       m_Kind: 1
       m_SubKind: 
-  m_BuildTargetBatching: []
+  m_BuildTargetBatching:
+  - m_BuildTarget: Android
+    m_StaticBatching: 1
+    m_DynamicBatching: 0
   m_BuildTargetShaderSettings: []
   m_BuildTargetGraphicsJobs:
   - m_BuildTarget: WindowsStandaloneSupport

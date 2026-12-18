@@ -193,38 +193,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3356261103949308076}
     m_Modifications:
-    - target: {fileID: 2179484962632951165, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 2497849657283543330, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 3163658597494831187, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 3342192256615426658, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 3694215505564487691, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 4574123364322047646, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 4707519287165523046, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 4727250976201008307, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
     - target: {fileID: 4844113430369260412, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_Name
       value: HandMovableMirror (1)
@@ -233,10 +201,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5113931316568398575, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
     - target: {fileID: 5220129163865000328, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_RootOrder
       value: -1
@@ -281,10 +245,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -98.255
       objectReference: {fileID: 0}
-    - target: {fileID: 6369260316782875659, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
     - target: {fileID: 7453953661031271214, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_UseGravity
       value: 0
@@ -313,30 +273,11 @@ PrefabInstance:
       propertyPath: 'NetworkGuid.RawGuidValue.Array.data[1]'
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8200790910482972976, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
-    - target: {fileID: 8226930704885009200, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 5791303646409375220}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8e282e1095094a543b05f51093197533, type: 3}
---- !u!114 &5791303646409375220 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7527423118061416769, guid: 8e282e1095094a543b05f51093197533, type: 3}
-  m_PrefabInstance: {fileID: 4046502450968562869}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5919628046074132081 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7642237835131140804, guid: 8e282e1095094a543b05f51093197533, type: 3}
@@ -893,38 +834,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3356261103949308076}
     m_Modifications:
-    - target: {fileID: 2179484962632951165, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 2497849657283543330, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 3163658597494831187, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 3342192256615426658, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 3694215505564487691, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 4574123364322047646, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 4707519287165523046, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 4727250976201008307, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
     - target: {fileID: 4844113430369260412, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_Name
       value: HandMovableMirror
@@ -933,10 +842,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5113931316568398575, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
     - target: {fileID: 5220129163865000328, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_RootOrder
       value: -1
@@ -981,10 +886,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -98.255
       objectReference: {fileID: 0}
-    - target: {fileID: 6369260316782875659, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
     - target: {fileID: 7453953661031271214, guid: 8e282e1095094a543b05f51093197533, type: 3}
       propertyPath: m_UseGravity
       value: 0
@@ -1013,14 +914,6 @@ PrefabInstance:
       propertyPath: 'NetworkGuid.RawGuidValue.Array.data[1]'
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8200790910482972976, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
-    - target: {fileID: 8226930704885009200, guid: 8e282e1095094a543b05f51093197533, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 2383565714796207956}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1031,17 +924,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5220129163865000328, guid: 8e282e1095094a543b05f51093197533, type: 3}
   m_PrefabInstance: {fileID: 5288042977840033301}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2383565714796207956 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7527423118061416769, guid: 8e282e1095094a543b05f51093197533, type: 3}
-  m_PrefabInstance: {fileID: 5288042977840033301}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &2552496178586309841 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7642237835131140804, guid: 8e282e1095094a543b05f51093197533, type: 3}

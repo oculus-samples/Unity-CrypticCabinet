@@ -17922,6 +17922,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5678008539828959243}
   - component: {fileID: 3238920211729397908}
+  - component: {fileID: 6474511381350706783}
   m_Layer: 0
   m_Name: SelectionFrustum
   m_TagString: Untagged
@@ -17960,6 +17961,20 @@ MonoBehaviour:
   _maxLength: 5
   _radiusStart: 0.03
   _apertureDegrees: 15.6
+--- !u!114 &6474511381350706783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2285129839329126925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 438e12c9002f2c8489c81a2d3472b18d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _controller: {fileID: 7188293467949214506}
+  _offset: {x: 0, y: 0, z: 0}
 --- !u!1 &2285525279274983641
 GameObject:
   m_ObjectHideFlags: 0
@@ -18805,6 +18820,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9209064258608417457}
   - component: {fileID: 1364096076181334518}
+  - component: {fileID: 6698237206582149091}
   m_Layer: 0
   m_Name: SelectionFrustum
   m_TagString: Untagged
@@ -18843,6 +18859,20 @@ MonoBehaviour:
   _maxLength: 5
   _radiusStart: 0.03
   _apertureDegrees: 15.6
+--- !u!114 &6698237206582149091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2409259041263327107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 438e12c9002f2c8489c81a2d3472b18d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _controller: {fileID: 162548272819473824}
+  _offset: {x: 0, y: 0, z: 0}
 --- !u!1 &2411840365563807250
 GameObject:
   m_ObjectHideFlags: 0

@@ -240,7 +240,6 @@ MonoBehaviour:
   _data: {fileID: 3283}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -355,7 +354,6 @@ MonoBehaviour:
   _data: {fileID: 3878}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -470,7 +468,6 @@ MonoBehaviour:
   _data: {fileID: 3602}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -867,7 +864,6 @@ MonoBehaviour:
   _data: {fileID: 3415}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -982,7 +978,6 @@ MonoBehaviour:
   _data: {fileID: 3371}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1190,7 +1185,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1265,7 +1259,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1861,7 +1854,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1936,7 +1928,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -2011,7 +2002,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 6304621143038893837}
   _rigidbody: {fileID: 9165075043104914661}
-  _physicsGrabbable: {fileID: 6296453825608593059}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -2261,10 +2251,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 1.685
       objectReference: {fileID: 0}
-    - target: {fileID: 303574344615895471, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: _handGrabPoses.Array.size
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 628471008883059324, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
       propertyPath: m_Name
       value: MiniGenerator_MG1
@@ -2275,10 +2261,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 859129190918562436, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
       propertyPath: _handGrabPoses.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 877021511344964984, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1122593232117871375, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
@@ -2335,10 +2317,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2628503764739004222, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
       propertyPath: m_IsKinematic
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3193144152860103028, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3396418254517474045, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
@@ -2817,18 +2795,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.0896
       objectReference: {fileID: 0}
-    - target: {fileID: 8843040680832276115, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.343
-      objectReference: {fileID: 0}
-    - target: {fileID: 8843040680832276115, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.049
-      objectReference: {fileID: 0}
-    - target: {fileID: 9009760971195346570, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: '_renderers.Array.data[0]'
-      value: 
-      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4696435613999326070, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
     - {fileID: 9009760971195346570, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
@@ -2997,17 +2963,6 @@ MonoBehaviour:
       m_Calls: []
   m_originDistanceBeforeReposition: 60
   m_checkFrequencySecs: 1
---- !u!114 &6296453825608593059 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 877021511344964984, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-  m_PrefabInstance: {fileID: 6578264879551704027}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6049027007117803943}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6304621143038893837 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 879383389933368534, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}

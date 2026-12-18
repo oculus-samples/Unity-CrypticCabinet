@@ -274,7 +274,6 @@ MonoBehaviour:
   _useClosestPointAsGrabSource: 0
   _releaseDistance: 0
   _resetGrabOnGrabsUpdated: 1
-  _physicsGrabbable: {fileID: 0}
 --- !u!1 &3231718056105796898
 GameObject:
   m_ObjectHideFlags: 0
@@ -984,7 +983,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 51726530812282029}
   _rigidbody: {fileID: 1457544009606063978}
-  _physicsGrabbable: {fileID: 3465111248801996309}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1063,7 +1061,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 51726530812282029}
   _rigidbody: {fileID: 1457544009606063978}
-  _physicsGrabbable: {fileID: 3465111248801996309}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1108,7 +1105,6 @@ GameObject:
   - component: {fileID: 1694798184918221878}
   - component: {fileID: 1975023892296980606}
   - component: {fileID: 5671228382164228457}
-  - component: {fileID: 3465111248801996309}
   - component: {fileID: 8083000960990753667}
   m_Layer: 0
   m_Name: Earth
@@ -1158,9 +1154,9 @@ MonoBehaviour:
   _twoGrabTransformer: {fileID: 0}
   _targetTransform: {fileID: 0}
   _maxGrabPoints: -1
-  _rigidbody: {fileID: 0}
+  _rigidbody: {fileID: 1457544009606063978}
   _kinematicWhileSelected: 1
-  _throwWhenUnselected: 1
+  _throwWhenUnselected: 0
   _forceKinematicDisabled: 0
 --- !u!54 &1457544009606063978
 Rigidbody:
@@ -1169,10 +1165,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8940659897447410198}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -1367,21 +1363,6 @@ MonoBehaviour:
   OnFadeEnd:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &3465111248801996309
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8940659897447410198}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _pointable: {fileID: 51726530812282029}
-  _rigidbody: {fileID: 1457544009606063978}
-  _scaleMassWithSize: 1
 --- !u!114 &8083000960990753667
 MonoBehaviour:
   m_ObjectHideFlags: 0

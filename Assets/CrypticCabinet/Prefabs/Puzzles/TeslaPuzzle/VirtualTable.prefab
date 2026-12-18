@@ -644,6 +644,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -665,9 +667,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &8214346205034815225
 MeshCollider:
@@ -752,6 +756,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -773,9 +779,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &5395213362205297631
 GameObject:
@@ -838,10 +846,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5395213362205297631}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -954,6 +962,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -975,9 +985,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &3779091494566384332
 MonoBehaviour:
@@ -1063,6 +1075,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1084,9 +1098,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &6606615116361690360
 GameObject:
@@ -1182,6 +1198,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1203,9 +1221,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &7282569525698404241
 GameObject:
@@ -1307,6 +1327,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1328,9 +1350,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!65 &8340874337038852165
 BoxCollider:
@@ -1360,10 +1384,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8431344933562049067}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -1442,6 +1466,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1463,9 +1489,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6621355308983526642
 MonoBehaviour:
@@ -1858,14 +1886,6 @@ PrefabInstance:
       propertyPath: 'NetworkGuid.RawGuidValue.Array.data[1]'
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 958771757603541005, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
-    - target: {fileID: 1390469200869331427, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
     - target: {fileID: 1528976744929705824, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
       value: 0
@@ -1894,10 +1914,6 @@ PrefabInstance:
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: 
       objectReference: {fileID: 0}
-    - target: {fileID: 1532387976314606164, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
     - target: {fileID: 2312104793532760695, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_Name
       value: TeslaCoil
@@ -1905,14 +1921,6 @@ PrefabInstance:
     - target: {fileID: 2312104793532760695, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_IsActive
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2359891368836317842, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
-    - target: {fileID: 2625946808575796529, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _surface
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2692465272365517698, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_RootOrder
@@ -1970,10 +1978,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2716196472063593696, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
     - target: {fileID: 2836177066454939736, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -1986,38 +1990,14 @@ PrefabInstance:
       propertyPath: m_IsKinematic
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5649568738773564384, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
-    - target: {fileID: 5841202438172232934, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: '_handGrabPoses.Array.data[1]'
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 6579580914905060291, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7338795716479833550, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
-    - target: {fileID: 8381965117829400108, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
-    - target: {fileID: 8586224210072794729, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
     - target: {fileID: 8647825879957441476, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9033066478834328594, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-      propertyPath: _physicsGrabbable
-      value: 
-      objectReference: {fileID: 3051922579887803403}
     m_RemovedComponents:
     - {fileID: 2836177066454939736, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
     - {fileID: 2326058209033101689, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
@@ -2052,17 +2032,6 @@ BoxCollider:
   m_CorrespondingSourceObject: {fileID: 6579580914905060291, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
   m_PrefabInstance: {fileID: 5381292490699906065}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &3051922579887803403 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6986396289446563866, guid: ae3d1df3122579242a32ed024f14e254, type: 3}
-  m_PrefabInstance: {fileID: 5381292490699906065}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7689911812889419366}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &3651591174867523541 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8647825879957441476, guid: ae3d1df3122579242a32ed024f14e254, type: 3}

@@ -36,6 +36,12 @@ namespace CrypticCabinet.SceneManagement
         private readonly List<List<Cell>> m_cells = new();
 
         /// <summary>
+        /// Index of each cell in <see cref="m_cells"/> by the transform of its collider, so physics query results
+        /// map to cells without scanning the whole grid.
+        /// </summary>
+        private readonly Dictionary<Transform, CellIndex> m_cellIndexByTransform = new();
+
+        /// <summary>
         /// The floor mesh collider, used for placing the cells.
         /// </summary>
         private MeshCollider m_meshCollider;
@@ -109,6 +115,8 @@ namespace CrypticCabinet.SceneManagement
                 Destroy(cell.CellDebugRoot.gameObject);
             }
 
+            m_cellIndexByTransform.Clear();
+
             if (m_cellsRootTransform != null)
             {
                 Destroy(m_cellsRootTransform.gameObject);
@@ -128,20 +136,10 @@ namespace CrypticCabinet.SceneManagement
         {
             for (var j = 0; j < hitCount; j++)
             {
-                foreach (var t in m_cells)
+                if (m_cellIndexByTransform.TryGetValue(hitColliders[j].transform, out var index) &&
+                    m_cells[index.X][index.Y].Blocked)
                 {
-                    for (var y = 0; y < t.Count; y++)
-                    {
-                        if (t[y].CellDebugRoot != hitColliders[j].transform)
-                        {
-                            continue;
-                        }
-
-                        if (t[y].Blocked)
-                        {
-                            return false;
-                        }
-                    }
+                    return false;
                 }
             }
             return true;
@@ -152,22 +150,16 @@ namespace CrypticCabinet.SceneManagement
             var hitCells = new List<CellIndex>();
             for (var j = 0; j < hitCount; j++)
             {
-                for (var x = 0; x < m_cells.Count; x++)
+                if (!m_cellIndexByTransform.TryGetValue(hitColliders[j].transform, out var index))
                 {
-                    var t = m_cells[x];
-                    for (var y = 0; y < t.Count; y++)
-                    {
-                        var cell = t[y];
-                        if (cell.CellDebugRoot != hitColliders[j].transform)
-                        {
-                            continue;
-                        }
-
-                        hitCells.Add(new CellIndex { X = x, Y = y });
-                        cell.Blocked = true;
-                        t[y] = cell;
-                    }
+                    continue;
                 }
+
+                hitCells.Add(index);
+                var column = m_cells[index.X];
+                var cell = column[index.Y];
+                cell.Blocked = true;
+                column[index.Y] = cell;
             }
 
             UpdateDistanceField(hitCells);
@@ -332,6 +324,7 @@ namespace CrypticCabinet.SceneManagement
                         m_largestDistToEdge = Mathf.Max(distance, m_largestDistToEdge);
                         var cellRenderer = debugVisualiser.GetComponent<Renderer>();
                         cellRenderer.enabled = false;
+                        m_cellIndexByTransform[debugVisualiser] = new CellIndex { X = x, Y = m_cells[x].Count };
                         m_cells[x].Add(new Cell
                         {
                             CellDebugRoot = debugVisualiser,
@@ -422,6 +415,12 @@ namespace CrypticCabinet.SceneManagement
 
         private void UpdateDebugVisible()
         {
+            if (m_debugViewEnabled)
+            {
+                // The cell colours are only kept up to date while the debug view is visible.
+                UpdateCellVisualisations();
+            }
+
             foreach (var cell in from column in m_cells from cell in column where cell.DebugRenderer != null select cell)
             {
                 cell.DebugRenderer.enabled = m_debugViewEnabled;
@@ -586,7 +585,10 @@ namespace CrypticCabinet.SceneManagement
                     var ren = cell.DebugRenderer;
                     if (ren != null)
                     {
-                        ren.material.color = cell.Blocked ? Color.red : Color.green;
+                        if (m_debugViewEnabled)
+                        {
+                            ren.material.color = cell.Blocked ? Color.red : Color.green;
+                        }
 #if UNITY_EDITOR
                         cell.CellDebugRoot.gameObject.name = cell.DistanceToAnyObject.ToString(CultureInfo.InvariantCulture);
 #endif

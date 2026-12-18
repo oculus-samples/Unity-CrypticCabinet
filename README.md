@@ -10,12 +10,12 @@ This codebase serves as a reference and template for MR projects. You can test t
 
 This project showcases Scene API, Passthrough, Shared Spatial Anchors, Colocation, Interaction SDK, and Passthrough Styling in a multiplayer escape room experience.
 
-Built using the [Unity engine](https://unity.com/) with Unity 6000.0.66f2 and [Photon Fusion](https://doc.photonengine.com/fusion/current/fusion-intro) for networking, it demonstrates how the app adapts to the physical environment through capabilities like Scene understanding, real-time multiplayer collaboration, and dynamic content placement.
+Built using the [Unity engine](https://unity.com/) with Unity 6000.3.13f1 and [Photon Fusion](https://doc.photonengine.com/fusion/current/fusion-intro) for networking, it demonstrates how the app adapts to the physical environment through capabilities like Scene understanding, real-time multiplayer collaboration, and dynamic content placement.
 
 ## How to Run the Project in Unity
 
 1. [Configure the project](./Documentation/ProjectConfiguration.md) with Meta Quest and Photon.
-2. Use *Unity 6000.0.66f2* or newer.
+2. Use *Unity 6000.3.13f1* or newer.
 3. Load the [Assets/CrypticCabinet/Scenes/MainScene.unity](./Assets/CrypticCabinet/Scenes/MainScene.unity) scene.
 4. To test in the Editor, use Quest Link:
     <details>
@@ -32,26 +32,30 @@ Built using the [Unity engine](https://unity.com/) with Unity 6000.0.66f2 and [P
     - Navigate to Unity and press "Play"; the application should launch on your headset automatically.
     </details>
 
-5. To test multiplayer in Editor, use Meta XR Simulator:
+5. To test multiplayer in Editor, use the Meta XR Simulator:
     <details>
       <summary><b>Enabling the Simulator</b></summary>
 
-    - Select Meta -> Simulator -> Enable Simulator
-    - Press Play
-    - The simulator should open a new window ([Simulator Docs](https://developers.meta.com/horizon/documentation/unity/xrsim-intro/))
+    - Install the [Meta XR Simulator](https://developers.meta.com/horizon/documentation/unity/xrsim-getting-started) app (it is no longer a Unity package).
+    - In Unity, activate it with its icon next to the "Play" button (or **Window > Meta > Meta XR Simulator > Activate**), then press "Play".
+    - The simulator opens a new window; run a synthetic environment (room) in it so the game can load that room ([Simulator Docs](https://developers.meta.com/horizon/documentation/unity/xrsim-intro/)).
     </details>
 
 ## Dependencies
 
 This project uses the following plugins and software:
 
-- [Unity](https://unity.com/download) 6000.0.66f2 or newer
-- [Meta XR Core SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-core-sdk-269169)
-- [Meta XR Platform SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-platform-sdk-262366)
-- [Meta XR Interaction SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-interaction-sdk-265014)
-- [Mixed Reality Utility Kit](https://assetstore.unity.com/packages/tools/integration/meta-mr-utility-kit-272450)
+- [Unity](https://unity.com/download) 6000.3.13f1 or newer
+- [Meta XR SDK](https://assetstore.unity.com/packages/sdk/meta-xr-sdk-9022845) (Unity Package Manager):
+   - Core SDK 210.0.0
+   - Platform SDK 210.0.0
+   - Interaction SDK 210.0.0
+   - Interaction SDK OVR Integration 210.0.0
+   - MR Utility Kit 210.0.0
 - [Photon Fusion](https://www.photonengine.com/fusion)
 - [UniTask](https://github.com/Cysharp/UniTask)
+
+The Meta XR SDK packages listed above are released under the [Oculus SDK License Agreement](https://developer.oculus.com/licenses/oculussdk/).
 
 To test this project within Unity, you need:
 

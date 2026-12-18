@@ -51,7 +51,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -315,7 +314,6 @@ MonoBehaviour:
   _data: {fileID: 1866112506518681983}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -523,7 +521,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -787,7 +784,6 @@ MonoBehaviour:
   _data: {fileID: 4180098708061293603}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -902,7 +898,6 @@ MonoBehaviour:
   _data: {fileID: 2883471145635674454}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1016,7 +1011,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1707,7 +1701,6 @@ MonoBehaviour:
   _data: {fileID: 7063580596674562099}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1821,7 +1814,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1896,7 +1888,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1972,7 +1963,6 @@ MonoBehaviour:
   _data: {fileID: 7169918505372453479}
   _pointableElement: {fileID: 2254909723885120554}
   _rigidbody: {fileID: 3964694643336007618}
-  _physicsGrabbable: {fileID: 2257693815206026628}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -2209,10 +2199,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MiniGenerator_MG2
       objectReference: {fileID: 0}
-    - target: {fileID: 877021511344964984, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1137654234779186178, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
       propertyPath: _interactables.Array.size
       value: 10
@@ -2381,14 +2367,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5613590110026381497, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.497
-      objectReference: {fileID: 0}
-    - target: {fileID: 5613590110026381497, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.164
-      objectReference: {fileID: 0}
     - target: {fileID: 6461108430837192255, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
       propertyPath: m_voltage
       value: 7000
@@ -2549,18 +2527,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.078
       objectReference: {fileID: 0}
-    - target: {fileID: 8843040680832276115, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.511
-      objectReference: {fileID: 0}
-    - target: {fileID: 8875423399194635613, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.061
-      objectReference: {fileID: 0}
-    - target: {fileID: 9009760971195346570, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-      propertyPath: '_renderers.Array.data[0]'
-      value: 
-      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4696435613999326070, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
     m_RemovedGameObjects:
@@ -2686,17 +2652,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 43f86b14a27b52f4f9298c33015b5c26, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &2257693815206026628 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 877021511344964984, guid: a844e960cf41c054fa2df2eb06871a62, type: 3}
-  m_PrefabInstance: {fileID: 1404910855830919420}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2001843400034185856}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!2083052967 &2551786195259122634 stripped

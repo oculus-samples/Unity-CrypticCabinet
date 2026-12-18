@@ -1,6 +1,19 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 12/17/2026
+### Update
+* Update to Unity 6000.3.13f1
+* Update to SDK v210
+  * Retry loading the room when the scene discovery fails, then return to the main menu
+* Update the colocation package and the Meta Tutorial Framework (1.0.7)
+
+### Fixes
+* Reduce the stall when placing objects at the start of a game.
+* Fix controller distance-grab pointers getting stuck on the floor during Room Layout.
+* Align room shadows with the scanned surfaces.
+* Restore grabbing and snapping behavior for affected puzzle objects.
+
 ## 06/11/2026
 ### Update
 * Update to Unity 6000.0.66f2
@@ -11,11 +24,11 @@ All notable changes to this project will be documented in this file.
 ## 06/10/2026
 * Update to SDK v201
 
-## 01/23/2025
+## 01/23/2026
 * Update to SDK v81
 * Update to Unity 6000.0.59f2
 
-## 04/09/2025
+## 09/04/2025
 ### Update
 * Update to Unity6 (6000.0.50f1)
 * Update to SDK v78

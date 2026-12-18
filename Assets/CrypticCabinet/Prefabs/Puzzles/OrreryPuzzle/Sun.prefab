@@ -178,7 +178,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -253,7 +252,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -433,6 +431,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -454,9 +454,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!135 &3353889479776445427
 SphereCollider:
@@ -531,7 +533,6 @@ MonoBehaviour:
   _data: {fileID: 2275887837315386096}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -739,7 +740,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -908,7 +908,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1078,7 +1077,6 @@ MonoBehaviour:
   _data: {fileID: 5334024640816476729}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1381,7 +1379,6 @@ MonoBehaviour:
   _data: {fileID: 2118992584826360792}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1495,7 +1492,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1571,7 +1567,6 @@ MonoBehaviour:
   _data: {fileID: 3459493339940607811}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -2048,7 +2043,6 @@ MonoBehaviour:
   _data: {fileID: 2425655423314657342}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -2165,7 +2159,6 @@ MonoBehaviour:
   _useClosestPointAsGrabSource: 0
   _releaseDistance: 0
   _resetGrabOnGrabsUpdated: 1
-  _physicsGrabbable: {fileID: 0}
 --- !u!1 &7855067479861909578
 GameObject:
   m_ObjectHideFlags: 0
@@ -2376,7 +2369,6 @@ GameObject:
   - component: {fileID: 6199664668013953475}
   - component: {fileID: 421418334172198139}
   - component: {fileID: 4501446409091718664}
-  - component: {fileID: 7120492801060263348}
   - component: {fileID: 8845004690076448535}
   m_Layer: 0
   m_Name: Sun
@@ -2436,9 +2428,9 @@ MonoBehaviour:
   _twoGrabTransformer: {fileID: 0}
   _targetTransform: {fileID: 0}
   _maxGrabPoints: -1
-  _rigidbody: {fileID: 0}
+  _rigidbody: {fileID: 6218059057303273239}
   _kinematicWhileSelected: 1
-  _throwWhenUnselected: 1
+  _throwWhenUnselected: 0
   _forceKinematicDisabled: 0
 --- !u!54 &6218059057303273239
 Rigidbody:
@@ -2447,10 +2439,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8550430318819529450}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -2804,21 +2796,6 @@ MonoBehaviour:
       m_Calls: []
   m_originDistanceBeforeReposition: 60
   m_checkFrequencySecs: 1
---- !u!114 &7120492801060263348
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8550430318819529450}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _pointable: {fileID: 1961433999731176316}
-  _rigidbody: {fileID: 6218059057303273239}
-  _scaleMassWithSize: 1
 --- !u!114 &8845004690076448535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3022,7 +2999,6 @@ MonoBehaviour:
   _data: {fileID: 7250141434243954684}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -3136,7 +3112,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 1961433999731176316}
   _rigidbody: {fileID: 6218059057303273239}
-  _physicsGrabbable: {fileID: 7120492801060263348}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8

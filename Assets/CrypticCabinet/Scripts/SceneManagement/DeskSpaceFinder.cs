@@ -228,6 +228,12 @@ namespace CrypticCabinet.SceneManagement
 
         private void UpdateDebugVisible()
         {
+            if (m_debugViewEnabled)
+            {
+                // The cell colours are only kept up to date while the debug view is visible.
+                UpdateCellVisualisations();
+            }
+
             foreach (var cell in from column in m_cells from cell in column where cell.DebugRenderer != null select cell)
             {
                 cell.DebugRenderer.enabled = m_debugViewEnabled;
@@ -484,7 +490,7 @@ namespace CrypticCabinet.SceneManagement
                 foreach (var cell in column)
                 {
                     var ren = cell.DebugRenderer;
-                    if (ren != null)
+                    if (ren != null && m_debugViewEnabled)
                     {
                         ren.material.color = cell.Blocked ? Color.red : Color.green;
                     }

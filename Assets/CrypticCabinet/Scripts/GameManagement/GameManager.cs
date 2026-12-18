@@ -3,6 +3,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using CrypticCabinet.Passthrough;
 using CrypticCabinet.Photon;
 using CrypticCabinet.SceneManagement;
@@ -36,6 +37,11 @@ namespace CrypticCabinet.GameManagement
         [SerializeField] private GameObject m_sceneUnderstanding;
         [SerializeField] private SceneUnderstandingLocationPlacer m_objectPlacer;
         [SerializeField] private PassthroughConfigurator m_passthroughConfiguratorPrefab;
+
+        /// <summary>
+        ///     How many times the room is requested from the device before giving up.
+        /// </summary>
+        private const int SCENE_LOAD_ATTEMPTS = 3;
 
         private int m_currentGamePhaseIndex;
         private bool m_gameplayStarted;
@@ -84,7 +90,7 @@ namespace CrypticCabinet.GameManagement
 
             UISystem.Instance.ShowMessage("Analyzing the room.\nPlease wait...", null, -1);
             m_sceneUnderstanding.SetActive(true);
-            _ = MRUK.Instance.LoadSceneFromDevice().ConfigureAwait(true);
+            _ = LoadSceneFromDevice();
             
             if (m_waitForSceneUnderstandingCoroutine != null)
             {
@@ -153,6 +159,58 @@ namespace CrypticCabinet.GameManagement
         }
 
         /// <summary>
+        ///     Loads the room from the device. MR Utility Kit fails the scene discovery if it can't start or if it
+        ///     stalls, so on the master client (single player or host) failed attempts are retried before falling
+        ///     back to <see cref="OnSceneLoadingFailed"/>. Guests already use the room shared by the host, so a failed
+        ///     local load is only logged, as before.
+        /// </summary>
+        private async Task LoadSceneFromDevice()
+        {
+            try
+            {
+                for (var attempt = 1; ; attempt++)
+                {
+                    var result = await MRUK.Instance.LoadSceneFromDevice();
+
+                    // DiscoveryOngoing: another load is running and raises SceneLoadedEvent when it completes.
+                    if (this == null || result is MRUK.LoadDeviceResult.Success or MRUK.LoadDeviceResult.DiscoveryOngoing)
+                    {
+                        return;
+                    }
+
+                    var connector = PhotonConnector.Instance;
+                    if (connector == null || connector.Runner == null || !connector.IsMasterClient())
+                    {
+                        Debug.LogWarning($"[GameManager] Loading the local room failed: {result}");
+                        return;
+                    }
+
+                    var canRetry = result is not (MRUK.LoadDeviceResult.NoScenePermission
+                        or MRUK.LoadDeviceResult.FailurePermissionInsufficient
+                        or MRUK.LoadDeviceResult.NoRoomsFound
+                        or MRUK.LoadDeviceResult.NotInitialized);
+                    if (!canRetry || attempt >= SCENE_LOAD_ATTEMPTS)
+                    {
+                        Debug.LogError($"[GameManager] Loading the room failed after {attempt} attempt(s): {result}");
+                        OnSceneLoadingFailed();
+                        return;
+                    }
+
+                    Debug.LogWarning($"[GameManager] Loading the room failed ({result}), retrying.");
+                    await Task.Delay(1000);
+                    if (this == null)
+                    {
+                        return;
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                Debug.LogException(e);
+            }
+        }
+
+        /// <summary>
         /// Callback when the Scene fails too load. We cancel the coroutine for scene understanding, show an error
         /// message and restart the game.
         /// </summary>
@@ -164,7 +222,25 @@ namespace CrypticCabinet.GameManagement
                 m_waitForSceneUnderstandingCoroutine = null;
             }
 
-            UISystem.Instance.ShowMessage("No room found.\nReturning to main menu...", RestartGameplay, 3);
+            UISystem.Instance.ShowMessage("No room found.\nReturning to main menu...", ShutdownAndRestartGameplay, 3);
+        }
+
+        /// <summary>
+        ///     Shuts down the Photon session before reloading the scene, as the other ways back to the main menu do.
+        /// </summary>
+        private async void ShutdownAndRestartGameplay()
+        {
+            try
+            {
+                if (PhotonConnector.Instance != null)
+                {
+                    await PhotonConnector.Instance.Shutdown();
+                }
+            }
+            finally
+            {
+                RestartGameplay();
+            }
         }
 
         /// <summary>

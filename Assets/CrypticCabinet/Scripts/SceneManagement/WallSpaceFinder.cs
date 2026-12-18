@@ -75,6 +75,12 @@ namespace CrypticCabinet.SceneManagement
         private readonly List<WallCells> m_testableWalls = new();
 
         /// <summary>
+        ///     Wall, column and cell index of each cell collider, so physics query results map to cells without
+        ///     scanning every wall.
+        /// </summary>
+        private readonly Dictionary<Collider, (int wallIndex, int columnIndex, int cellIndex)> m_cellIndexByCollider = new();
+
+        /// <summary>
         ///     Flag for if the debug should be enabled.
         /// </summary>
         private bool m_cellVisibleDebug;
@@ -106,6 +112,7 @@ namespace CrypticCabinet.SceneManagement
             }
 
             m_testableWalls.Clear();
+            m_cellIndexByCollider.Clear();
         }
 
         /// <summary>
@@ -197,6 +204,7 @@ namespace CrypticCabinet.SceneManagement
                     // Add box collider and set the size to be the calculated cell dimensions. 
                     var boxCollider = newCell.AddComponent<BoxCollider>();
                     boxCollider.size = new Vector3(xCellSize, yCellSize, 0.6f);
+                    m_cellIndexByCollider[boxCollider] = (m_testableWalls.Count - 1, xIndex, verticalWallCells.Count);
 
                     // Add this new cell to the array of cells for this column.
                     verticalWallCells.Add(new Cell
@@ -290,23 +298,7 @@ namespace CrypticCabinet.SceneManagement
         /// <returns>Returns the array index for the wall, column and cell.</returns>
         private (int wallIndex, int columnIndex, int cellIndex) GetCellForCollider(Collider collider)
         {
-            for (var wallIndex = 0; wallIndex < m_testableWalls.Count; wallIndex++)
-            {
-                var wall = m_testableWalls[wallIndex];
-                for (var columnIndex = 0; columnIndex < wall.WallColumnCells.Count; columnIndex++)
-                {
-                    var wallColumn = wall.WallColumnCells[columnIndex];
-                    for (var cellIndex = 0; cellIndex < wallColumn.Count; cellIndex++)
-                    {
-                        if (wallColumn[cellIndex].Collider.GetInstanceID() == collider.GetInstanceID())
-                        {
-                            return (wallIndex, columnIndex, cellIndex);
-                        }
-                    }
-                }
-            }
-
-            return (-1, -1, -1);
+            return m_cellIndexByCollider.TryGetValue(collider, out var index) ? index : (-1, -1, -1);
         }
 
         /// <summary>
@@ -424,21 +416,17 @@ namespace CrypticCabinet.SceneManagement
         {
             for (var j = 0; j < hitCount; j++)
             {
-                foreach (var column in m_testableWalls[wallIndex].WallColumnCells)
+                var (hitWallIndex, columnIndex, cellIndex) = GetCellForCollider(hitColliders[j]);
+                if (hitWallIndex != wallIndex)
                 {
-                    for (var y = 0; y < column.Count; y++)
-                    {
-                        if (column[y].Collider != hitColliders[j])
-                        {
-                            continue;
-                        }
+                    continue;
+                }
 
-                        if (ignoreSceneBlocked ? column[y].IsBlockedByPlacedObject :
-                               (column[y].IsBlockedByScene || column[y].IsBlockedByPlacedObject))
-                        {
-                            return false;
-                        }
-                    }
+                var cell = m_testableWalls[wallIndex].WallColumnCells[columnIndex][cellIndex];
+                if (ignoreSceneBlocked ? cell.IsBlockedByPlacedObject :
+                       (cell.IsBlockedByScene || cell.IsBlockedByPlacedObject))
+                {
+                    return false;
                 }
             }
             return true;
@@ -448,20 +436,16 @@ namespace CrypticCabinet.SceneManagement
         {
             for (var j = 0; j < hitCount; j++)
             {
-                foreach (var column in m_testableWalls[wallIndex].WallColumnCells)
+                var (hitWallIndex, columnIndex, cellIndex) = GetCellForCollider(hitColliders[j]);
+                if (hitWallIndex != wallIndex)
                 {
-                    for (var y = 0; y < column.Count; y++)
-                    {
-                        if (column[y].Collider != hitColliders[j])
-                        {
-                            continue;
-                        }
-
-                        var cell = column[y];
-                        cell.IsBlockedByPlacedObject = true;
-                        column[y] = cell;
-                    }
+                    continue;
                 }
+
+                var column = m_testableWalls[wallIndex].WallColumnCells[columnIndex];
+                var cell = column[cellIndex];
+                cell.IsBlockedByPlacedObject = true;
+                column[cellIndex] = cell;
             }
         }
 

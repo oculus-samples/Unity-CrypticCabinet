@@ -53,7 +53,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2414921143513779533}
   _rigidbody: {fileID: 3235677814174687666}
-  _physicsGrabbable: {fileID: 2667608546539326029}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -380,7 +379,6 @@ GameObject:
   - component: {fileID: 8046552122621603389}
   - component: {fileID: 3451504557577212725}
   - component: {fileID: 3266754110151986781}
-  - component: {fileID: 2667608546539326029}
   - component: {fileID: 8031326517407792694}
   m_Layer: 0
   m_Name: Saturn
@@ -430,9 +428,9 @@ MonoBehaviour:
   _twoGrabTransformer: {fileID: 0}
   _targetTransform: {fileID: 0}
   _maxGrabPoints: -1
-  _rigidbody: {fileID: 0}
+  _rigidbody: {fileID: 3235677814174687666}
   _kinematicWhileSelected: 1
-  _throwWhenUnselected: 1
+  _throwWhenUnselected: 0
   _forceKinematicDisabled: 0
 --- !u!54 &3235677814174687666
 Rigidbody:
@@ -441,10 +439,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4119354696360870492}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -639,21 +637,6 @@ MonoBehaviour:
   OnFadeEnd:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &2667608546539326029
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4119354696360870492}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bedaac29a943f844a7074b53c8bdf9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _pointable: {fileID: 2414921143513779533}
-  _rigidbody: {fileID: 3235677814174687666}
-  _scaleMassWithSize: 1
 --- !u!114 &8031326517407792694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1103,7 +1086,6 @@ MonoBehaviour:
   _data: {fileID: 0}
   _pointableElement: {fileID: 2414921143513779533}
   _rigidbody: {fileID: 3235677814174687666}
-  _physicsGrabbable: {fileID: 2667608546539326029}
   _resetGrabOnGrabsUpdated: 1
   _scoringModifier:
     _positionRotationWeight: 0.8
@@ -1183,7 +1165,6 @@ MonoBehaviour:
   _useClosestPointAsGrabSource: 0
   _releaseDistance: 0
   _resetGrabOnGrabsUpdated: 1
-  _physicsGrabbable: {fileID: 0}
 --- !u!1 &8400925584822218882
 GameObject:
   m_ObjectHideFlags: 0

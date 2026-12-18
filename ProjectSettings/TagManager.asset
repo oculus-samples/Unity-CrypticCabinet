@@ -33,6 +33,9 @@ TagManager:
   - LocoText
   - QDSUITextInputField
   - QDSUIToggleCheckboxRadio
+  - QDSUIBackplate
+  - QDSUILineDrawing
+  - QDSUIToggleThumbnail
   layers:
   - Default
   - TransparentFX
